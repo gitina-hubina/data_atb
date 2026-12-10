@@ -430,21 +430,21 @@
     "quantity": 0
   },
   {
-    "id": "40641",
-    "name": "Напій 0,5 л NON STOP ZOOM безалкогольний енергетичний сильногазований ж/б",
-    "category": "Енергетичні",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/93569/catalog_list_93569.jpg",
-    "oldPrice": "41.90",
+    "id": "40577",
+    "name": "Соус 200г Щедро Гострий Батумский д/пак",
+    "category": "Соуси, кетчупи",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/89567/catalog_list_89567.jpg",
+    "oldPrice": "43.40",
     "newPrice": "28.90",
     "cardPrice": "--.--",
     "quantity": 0
   },
   {
-    "id": "42339",
-    "name": "Майонезний соус 300 г Своя лінія Легкий 28% д/пак",
-    "category": "Майонез",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/94127/catalog_list_94127.jpg",
-    "oldPrice": "44.50",
+    "id": "40641",
+    "name": "Напій 0,5 л NON STOP ZOOM безалкогольний енергетичний сильногазований ж/б",
+    "category": "Енергетичні",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/93569/catalog_list_93569.jpg",
+    "oldPrice": "41.90",
     "newPrice": "28.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -470,11 +470,11 @@
     "quantity": 0
   },
   {
-    "id": "40577",
-    "name": "Соус 200г Щедро Гострий Батумский д/пак",
-    "category": "Соуси, кетчупи",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/89567/catalog_list_89567.jpg",
-    "oldPrice": "43.40",
+    "id": "42339",
+    "name": "Майонезний соус 300 г Своя лінія Легкий 28% д/пак",
+    "category": "Майонез",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/94127/catalog_list_94127.jpg",
+    "oldPrice": "44.50",
     "newPrice": "28.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -540,16 +540,6 @@
     "quantity": 0
   },
   {
-    "id": "45267",
-    "name": "Оливки чорні 70 г Своя Лінія без рідини б/к ПЕТ/пак",
-    "category": "Овочева та фруктова консервація",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/105465/catalog_list_105465.jpg",
-    "oldPrice": "46.90",
-    "newPrice": "34.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "42333",
     "name": "Майонез 300г Своя Лінія 50% Смачний д/пак",
     "category": "Майонез",
@@ -570,32 +560,22 @@
     "quantity": 0
   },
   {
+    "id": "45267",
+    "name": "Оливки чорні 70 г Своя Лінія без рідини б/к ПЕТ/пак",
+    "category": "Овочева та фруктова консервація",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/105465/catalog_list_105465.jpg",
+    "oldPrice": "46.90",
+    "newPrice": "34.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "32605",
     "name": "Чай ((20+2)*1,6г) LOVARE Імбирний ранок суміш чаю трав'яного та ягідного з імбирем та лимоном к/уп",
     "category": "Чай",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/66209/catalog_list_66209.jpg",
     "oldPrice": "59.90",
     "newPrice": "35.70",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "44515",
-    "name": "Вафлі 190 г Своя Лінія з начинкою з какао та ароматом шоколаду м/уп",
-    "category": "Вафлі",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/102057/catalog_list_102057.jpg",
-    "oldPrice": "52.50",
-    "newPrice": "36.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "44519",
-    "name": "Вафлі 190 г Своя Лінія з ароматом Малина-йогурт м/уп",
-    "category": "Вафлі",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/102061/catalog_list_102061.jpg",
-    "oldPrice": "52.50",
-    "newPrice": "36.50",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -624,6 +604,26 @@
     "name": "Вафлі 190 г Своя Лінія з молочною начинкою м/уп",
     "category": "Вафлі",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/102065/catalog_list_102065.jpg",
+    "oldPrice": "52.50",
+    "newPrice": "36.50",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "44519",
+    "name": "Вафлі 190 г Своя Лінія з ароматом Малина-йогурт м/уп",
+    "category": "Вафлі",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/102061/catalog_list_102061.jpg",
+    "oldPrice": "52.50",
+    "newPrice": "36.50",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "44515",
+    "name": "Вафлі 190 г Своя Лінія з начинкою з какао та ароматом шоколаду м/уп",
+    "category": "Вафлі",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/102057/catalog_list_102057.jpg",
     "oldPrice": "52.50",
     "newPrice": "36.50",
     "cardPrice": "--.--",
@@ -690,21 +690,21 @@
     "quantity": 0
   },
   {
-    "id": "42263",
-    "name": "Косметичне мило для душу 150 г DURU Fresh Sensations (Свіжість Джунглів) м/уп",
-    "category": "Мило",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/94033/catalog_list_94033.jpg",
-    "oldPrice": "61.40",
-    "newPrice": "38.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "33525",
     "name": "Кетчуп 380 г Торчин Лагідний д/пак",
     "category": "Соуси, кетчупи",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/73649/catalog_list_73649.jpg",
     "oldPrice": "51.50",
+    "newPrice": "38.50",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "42263",
+    "name": "Косметичне мило для душу 150 г DURU Fresh Sensations (Свіжість Джунглів) м/уп",
+    "category": "Мило",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/94033/catalog_list_94033.jpg",
+    "oldPrice": "61.40",
     "newPrice": "38.50",
     "cardPrice": "--.--",
     "quantity": 0
@@ -1115,16 +1115,6 @@
     "category": "Сири м'які",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/72653/catalog_list_72653.jpg",
     "oldPrice": "83.90",
-    "newPrice": "55.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "32231",
-    "name": "Мийний засіб для очищення унітазу 2*51г Своя Лінія Neo Pure Citrus/Flower/Aquatic/Blackberry",
-    "category": "Засоби для чищення",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/60083/catalog_list_60083.jpeg",
-    "oldPrice": "77.90",
     "newPrice": "55.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -1775,6 +1765,16 @@
     "category": "Діабетична та дієтична продукція",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/114811/catalog_list_114811.jpg",
     "oldPrice": "170.90",
+    "newPrice": "115.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "10725",
+    "name": "Люля-кебаб 0,5 кг Глобино охолоджений",
+    "category": "М'ясні напівфабрикати",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/100537/catalog_list_100537.png",
+    "oldPrice": "145.90",
     "newPrice": "115.90",
     "cardPrice": "--.--",
     "quantity": 0
