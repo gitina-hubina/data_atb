@@ -581,7 +581,7 @@
   },
   {
     "id": "7108",
-    "name": "Цукерка 42г Nestle Nuts",
+    "name": "Цукерка 42 г Nestle Nuts м/уп",
     "category": "Батончики",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/101097/catalog_list_101097.jpg",
     "oldPrice": "39.90",
@@ -640,10 +640,10 @@
     "quantity": 0
   },
   {
-    "id": "6016",
-    "name": "Соус 200г Торчин Тартар",
+    "id": "21699",
+    "name": "Соус 200 г Торчин Шаурма",
     "category": "Соуси, кетчупи",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/88535/catalog_list_88535.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/57269/catalog_list_57269.png",
     "oldPrice": "42.90",
     "newPrice": "27.50",
     "cardPrice": "--.--",
@@ -660,10 +660,10 @@
     "quantity": 0
   },
   {
-    "id": "21699",
-    "name": "Соус 200 г Торчин Шаурма",
+    "id": "6016",
+    "name": "Соус 200г Торчин Тартар",
     "category": "Соуси, кетчупи",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/57269/catalog_list_57269.png",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/88535/catalog_list_88535.jpg",
     "oldPrice": "42.90",
     "newPrice": "27.50",
     "cardPrice": "--.--",
@@ -1490,6 +1490,16 @@
     "quantity": 0
   },
   {
+    "id": "52235",
+    "name": "Сир м'який 100г  Vesna Моццарелла в розсолі  45% п/ет",
+    "category": "Сири м'які",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/127673/catalog_list_127673.jpg",
+    "oldPrice": "70.90",
+    "newPrice": "42.50",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "15029",
     "name": "Напій 2 л Живчик газований",
     "category": "Напої",
@@ -2166,16 +2176,6 @@
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/120135/catalog_list_120135.jpg",
     "oldPrice": "88.50",
     "newPrice": "59.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "25213",
-    "name": "Слайси РябChick з філе курячі сушені з перцем та паприкою 30 г",
-    "category": "Снеки",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/36065/catalog_list_36065.jpg",
-    "oldPrice": "93.30",
-    "newPrice": "59.90",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -3680,6 +3680,16 @@
     "quantity": 0
   },
   {
+    "id": "45907",
+    "name": "Піца 430 г Легко! \"М'ясна/Пепероні\" заморожена п/ет",
+    "category": "Тісто, Випічка, Піца",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/120827/catalog_list_120827.jpg",
+    "oldPrice": "200.90",
+    "newPrice": "129.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "38007",
     "name": "Напій винний газований 0,75 л GERMANIUM білий напівсолодкий слабоалкогольний 6 - 6,9 % ск/бут",
     "category": "Ігристе вино",
@@ -4590,12 +4600,12 @@
     "quantity": 0
   },
   {
-    "id": "30019",
-    "name": "Ковбaсa М'яснa лaвкa/Своя лінія Салямі Фірмова с/к вaк/yпaк",
-    "category": "Ковбаса",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125623/catalog_list_125623.jpg",
-    "oldPrice": "525.99",
-    "newPrice": "309.89",
+    "id": "5678",
+    "name": "Стейк Глобино зі свинячої корейки в вишневому маринаді охолоджений",
+    "category": "М'ясо охолоджене",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125961/catalog_list_125961.png",
+    "oldPrice": "385.99",
+    "newPrice": "306.89",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -4605,6 +4615,16 @@
     "category": "Нарізки та делікатеси",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/108905/catalog_list_108905.jpg",
     "oldPrice": "461.89",
+    "newPrice": "309.89",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "30019",
+    "name": "Ковбaсa М'яснa лaвкa/Своя лінія Салямі Фірмова с/к вaк/yпaк",
+    "category": "Ковбаса",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125623/catalog_list_125623.jpg",
+    "oldPrice": "525.99",
     "newPrice": "309.89",
     "cardPrice": "--.--",
     "quantity": 0
@@ -4666,16 +4686,6 @@
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/56093/catalog_list_56093.jpg",
     "oldPrice": "492.40",
     "newPrice": "344.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "929",
-    "name": "Грудинка Своя лінія Особлива",
-    "category": "Нарізки та делікатеси",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/654/catalog_list_654.jpg",
-    "oldPrice": "524.49",
-    "newPrice": "345.89",
     "cardPrice": "--.--",
     "quantity": 0
   },
