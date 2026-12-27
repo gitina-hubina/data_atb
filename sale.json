@@ -8080,36 +8080,6 @@
     "quantity": 0
   },
   {
-    "id": "83",
-    "name": "Шампунь 400 мл Pantene Pro-V Густе та міцне",
-    "category": "Шампуні",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124053/catalog_list_124053.jpg",
-    "oldPrice": "215.30",
-    "newPrice": "123.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "2437",
-    "name": "Шампунь 400 мл Pantene Pro-V Інтенсивне відновлення",
-    "category": "Шампуні",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124073/catalog_list_124073.jpg",
-    "oldPrice": "215.30",
-    "newPrice": "123.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "30919",
-    "name": "Шампунь 400 мл Pantene Pro-V ЖивКокт Об'ємне та міцне п/флакон",
-    "category": "Шампуні",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124273/catalog_list_124273.jpg",
-    "oldPrice": "215.30",
-    "newPrice": "123.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "25097",
     "name": "Вино 0,75 л Montelago Monastrell сухе червоне 13% об скл/пл Іспанія",
     "category": "Вино",
@@ -8150,21 +8120,21 @@
     "quantity": 0
   },
   {
-    "id": "49081",
-    "name": "Йогурт 1 кг Молокія білий 3% п/відро",
-    "category": "Йогурти",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/115823/catalog_list_115823.jpg",
-    "oldPrice": "154.90",
-    "newPrice": "125.30",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "4901",
     "name": "Гель для душу 250 мл Axe в асортименті (Dark Temptation/Apollo)",
     "category": "Гелі для душу",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/95099/catalog_list_95099.jpg",
     "oldPrice": "143.20",
+    "newPrice": "125.30",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "49081",
+    "name": "Йогурт 1 кг Молокія білий 3% п/відро",
+    "category": "Йогурти",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/115823/catalog_list_115823.jpg",
+    "oldPrice": "154.90",
     "newPrice": "125.30",
     "cardPrice": "--.--",
     "quantity": 0
@@ -8270,16 +8240,6 @@
     "quantity": 0
   },
   {
-    "id": "2629",
-    "name": "Вино 0,75л Коблево Мускат біле напівсолодке 9-12%, Україна",
-    "category": "Вино",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/28101/catalog_list_28101.jpg",
-    "oldPrice": "177.20",
-    "newPrice": "135.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "36693",
     "name": "Засіб для видалення жиру 0,8 кг Мастер Клинер з курком-розпилювачем п/флакон",
     "category": "Засоби для чищення",
@@ -8290,12 +8250,12 @@
     "quantity": 0
   },
   {
-    "id": "28957",
-    "name": "Паста зубна 100 мл Lacalut Сенситив Мультизахист к/уп",
-    "category": "Гігієна ротової порожнини",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/49941/catalog_list_49941.jpg",
-    "oldPrice": "169.40",
-    "newPrice": "136.30",
+    "id": "2629",
+    "name": "Вино 0,75л Коблево Мускат біле напівсолодке 9-12%, Україна",
+    "category": "Вино",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/28101/catalog_list_28101.jpg",
+    "oldPrice": "177.20",
+    "newPrice": "135.90",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -8310,12 +8270,12 @@
     "quantity": 0
   },
   {
-    "id": "33061",
-    "name": "Паста зубна 100 мл Lacalut Aktiv Herbal Захист вiд пародонтиту к/уп",
+    "id": "28957",
+    "name": "Паста зубна 100 мл Lacalut Сенситив Мультизахист к/уп",
     "category": "Гігієна ротової порожнини",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/64441/catalog_list_64441.jpg",
-    "oldPrice": "170.70",
-    "newPrice": "137.40",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/49941/catalog_list_49941.jpg",
+    "oldPrice": "169.40",
+    "newPrice": "136.30",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -8324,6 +8284,16 @@
     "name": "Паста зубна 100 мл Lacalut Aktiv Захист вiд пародонтиту",
     "category": "Гігієна ротової порожнини",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/37675/catalog_list_37675.jpg",
+    "oldPrice": "170.70",
+    "newPrice": "137.40",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "33061",
+    "name": "Паста зубна 100 мл Lacalut Aktiv Herbal Захист вiд пародонтиту к/уп",
+    "category": "Гігієна ротової порожнини",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/64441/catalog_list_64441.jpg",
     "oldPrice": "170.70",
     "newPrice": "137.40",
     "cardPrice": "--.--",
@@ -8680,21 +8650,21 @@
     "quantity": 0
   },
   {
-    "id": "835",
-    "name": "Вино 0,75л газоване Lambrusco Dell'Emilia IGT Giacobazzi напівcолодке біле 7,5%, Італія",
-    "category": "Ігристе вино",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/28645/catalog_list_28645.jpg",
-    "oldPrice": "234.90",
-    "newPrice": "163.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "3788",
     "name": "Напій винний 0,75л Perlino Fragolino ігристий білий ароматизований 7,5%, Італія",
     "category": "Ігристе вино",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/32887/catalog_list_32887.jpg",
     "oldPrice": "266.90",
+    "newPrice": "163.50",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "835",
+    "name": "Вино 0,75л газоване Lambrusco Dell'Emilia IGT Giacobazzi напівcолодке біле 7,5%, Італія",
+    "category": "Ігристе вино",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/28645/catalog_list_28645.jpg",
+    "oldPrice": "234.90",
     "newPrice": "163.50",
     "cardPrice": "--.--",
     "quantity": 0
@@ -8760,10 +8730,40 @@
     "quantity": 0
   },
   {
+    "id": "83",
+    "name": "Шампунь 400 мл Pantene Pro-V Густе та міцне",
+    "category": "Шампуні",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124053/catalog_list_124053.jpg",
+    "oldPrice": "--.--",
+    "newPrice": "168.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "2437",
+    "name": "Шампунь 400 мл Pantene Pro-V Інтенсивне відновлення",
+    "category": "Шампуні",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124073/catalog_list_124073.jpg",
+    "oldPrice": "--.--",
+    "newPrice": "168.90",
+    "cardPrice": "160.29",
+    "quantity": 0
+  },
+  {
     "id": "2162",
     "name": "Горілка 0,5л Гетьман ICE 40%",
     "category": "Горілка",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/24799/catalog_list_24799.jpg",
+    "oldPrice": "--.--",
+    "newPrice": "168.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "30919",
+    "name": "Шампунь 400 мл Pantene Pro-V ЖивКокт Об'ємне та міцне п/флакон",
+    "category": "Шампуні",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124273/catalog_list_124273.jpg",
     "oldPrice": "--.--",
     "newPrice": "168.90",
     "cardPrice": "--.--",
@@ -9230,21 +9230,21 @@
     "quantity": 0
   },
   {
-    "id": "26639",
-    "name": "Бренді 0,5 л Смак Вірменії п'ять зірочок 40 % об ск/пл Республіка Вірменія",
-    "category": "Бренді",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/36225/catalog_list_36225.jpg",
-    "oldPrice": "289.50",
-    "newPrice": "227.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "47361",
     "name": "Бренді виноградний витриманий 0,5 л Aznauri V.V.S.О.Р. п'ять років 40% об ск/пл Україна",
     "category": "Бренді",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/111707/catalog_list_111707.jpg",
     "oldPrice": "316.40",
+    "newPrice": "227.50",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "26639",
+    "name": "Бренді 0,5 л Смак Вірменії п'ять зірочок 40 % об ск/пл Республіка Вірменія",
+    "category": "Бренді",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/36225/catalog_list_36225.jpg",
+    "oldPrice": "289.50",
     "newPrice": "227.50",
     "cardPrice": "--.--",
     "quantity": 0
