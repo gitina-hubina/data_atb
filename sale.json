@@ -150,20 +150,20 @@
     "quantity": 0
   },
   {
-    "id": "51903",
-    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar dark з какао та аром. шоколаду глазурований м/уп",
+    "id": "51905",
+    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar light з молочною начинкою глазурований м/уп",
     "category": "Вафлі",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125627/catalog_list_125627.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125629/catalog_list_125629.jpg",
     "oldPrice": "13.40",
     "newPrice": "10.40",
     "cardPrice": "--.--",
     "quantity": 0
   },
   {
-    "id": "51905",
-    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar light з молочною начинкою глазурований м/уп",
+    "id": "51903",
+    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar dark з какао та аром. шоколаду глазурований м/уп",
     "category": "Вафлі",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125629/catalog_list_125629.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125627/catalog_list_125627.jpg",
     "oldPrice": "13.40",
     "newPrice": "10.40",
     "cardPrice": "--.--",
@@ -330,21 +330,21 @@
     "quantity": 0
   },
   {
-    "id": "29693",
-    "name": "Гірчиця 100 г Розумний вибір Класична міцна п/б",
-    "category": "Соуси, кетчупи",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/71985/catalog_list_71985.png",
-    "oldPrice": "15.40",
-    "newPrice": "12.30",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "26097",
     "name": "Морозиво 65 г Розумний вибір з какао 8% ваф/стакан м/уп (Ласка)",
     "category": "Морозиво",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/35281/catalog_list_35281.jpg",
     "oldPrice": "15.50",
+    "newPrice": "12.30",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "29693",
+    "name": "Гірчиця 100 г Розумний вибір Класична міцна п/б",
+    "category": "Соуси, кетчупи",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/71985/catalog_list_71985.png",
+    "oldPrice": "15.40",
     "newPrice": "12.30",
     "cardPrice": "--.--",
     "quantity": 0
@@ -380,6 +380,16 @@
     "quantity": 0
   },
   {
+    "id": "7319",
+    "name": "Приправа 25г Своя Лінія до курки суміш пряноароматична",
+    "category": "Приправи та маринади",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6492/catalog_list_6492.jpg",
+    "oldPrice": "15.70",
+    "newPrice": "12.70",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "7360",
     "name": "Приправа 25г Своя Лінія до м'яса суміш пряноароматична",
     "category": "Приправи та маринади",
@@ -400,16 +410,6 @@
     "quantity": 0
   },
   {
-    "id": "7321",
-    "name": "Приправа 25г Своя Лінія до плову суміш пряноароматична",
-    "category": "Приправи та маринади",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6494/catalog_list_6494.jpg",
-    "oldPrice": "15.70",
-    "newPrice": "12.70",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "7320",
     "name": "Приправа 25г Своя Лінія до картоплі суміш пряноароматична",
     "category": "Приправи та маринади",
@@ -420,10 +420,10 @@
     "quantity": 0
   },
   {
-    "id": "7319",
-    "name": "Приправа 25г Своя Лінія до курки суміш пряноароматична",
+    "id": "7321",
+    "name": "Приправа 25г Своя Лінія до плову суміш пряноароматична",
     "category": "Приправи та маринади",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6492/catalog_list_6492.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6494/catalog_list_6494.jpg",
     "oldPrice": "15.70",
     "newPrice": "12.70",
     "cardPrice": "--.--",
@@ -670,21 +670,21 @@
     "quantity": 0
   },
   {
-    "id": "31587",
-    "name": "Вафлі 30 г My Motto з какао-кремовою, горіхово-кремовою начинкою м/уп Болгарія",
-    "category": "Вафлі",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/60693/catalog_list_60693.png",
-    "oldPrice": "20.30",
-    "newPrice": "15.60",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "46975",
     "name": "Напій кавовий (18/18,7/21,3 г ) Jacobs Trio Pack смак в асортименті, м/уп",
     "category": "Кава, какао",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125953/catalog_list_125953.png",
     "oldPrice": "19.40",
+    "newPrice": "15.60",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "31587",
+    "name": "Вафлі 30 г My Motto з какао-кремовою, горіхово-кремовою начинкою м/уп Болгарія",
+    "category": "Вафлі",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/60693/catalog_list_60693.png",
+    "oldPrice": "20.30",
     "newPrice": "15.60",
     "cardPrice": "--.--",
     "quantity": 0
@@ -700,11 +700,11 @@
     "quantity": 0
   },
   {
-    "id": "47585",
-    "name": "Цибуля 20 г Domovyk смажена сушена м/уп",
-    "category": "Приправи та маринади",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/113121/catalog_list_113121.jpg",
-    "oldPrice": "19.50",
+    "id": "50651",
+    "name": "Сирок глазурований 36 г Злагода Персик 23% фольга",
+    "category": "Сирки глазуровані",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/120657/catalog_list_120657.jpg",
+    "oldPrice": "19.90",
     "newPrice": "15.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -2590,6 +2590,16 @@
     "quantity": 0
   },
   {
+    "id": "13052",
+    "name": "Шкарпетки чол. 1 пара Своя лінія Sport 232, склад:70/27/3, розмір: 39-42, 43-46",
+    "category": "Колготи, гольфи, шкарпетки",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/109549/catalog_list_109549.jpg",
+    "oldPrice": "44.70",
+    "newPrice": "32.60",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "15541",
     "name": "Йогурт 250 г Молокія Полуниця 1,4%",
     "category": "Йогурти",
@@ -2605,16 +2615,6 @@
     "category": "Йогурти",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/93961/catalog_list_93961.jpg",
     "oldPrice": "39.90",
-    "newPrice": "32.60",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "13052",
-    "name": "Шкарпетки чол. 1 пара Своя лінія Sport 232, склад:70/27/3, розмір: 39-42, 43-46",
-    "category": "Колготи, гольфи, шкарпетки",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/109549/catalog_list_109549.jpg",
-    "oldPrice": "44.70",
     "newPrice": "32.60",
     "cardPrice": "--.--",
     "quantity": 0
@@ -4320,16 +4320,6 @@
     "quantity": 0
   },
   {
-    "id": "29859",
-    "name": "Продукт молоковмісний сирний 150 г Розумний вибір Столичний 50% флоу-пак",
-    "category": "Сири тверді",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/112065/catalog_list_112065.jpg",
-    "oldPrice": "58.70",
-    "newPrice": "46.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "617",
     "name": "Чай (25 ф/п х 2г) Alokozay чорний",
     "category": "Чай",
@@ -4345,6 +4335,16 @@
     "category": "Крекери",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/531/catalog_list_531.jpg",
     "oldPrice": "57.50",
+    "newPrice": "46.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "29859",
+    "name": "Продукт молоковмісний сирний 150 г Розумний вибір Столичний 50% флоу-пак",
+    "category": "Сири тверді",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/112065/catalog_list_112065.jpg",
+    "oldPrice": "58.70",
     "newPrice": "46.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -5490,21 +5490,21 @@
     "quantity": 0
   },
   {
-    "id": "30099",
-    "name": "Крабові палички 250 г De Luxe Foods&Goods Selected 40%  заморожені п/етилен, , Латвія",
-    "category": "Крабові палички",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/53797/catalog_list_53797.jpg",
-    "oldPrice": "76.90",
-    "newPrice": "60.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "12379",
     "name": "Замінник вершків 200 г Mokate Carmen рослинного походження порошковий",
     "category": "Кава, какао",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/13174/catalog_list_13174.jpg",
     "oldPrice": "76.70",
+    "newPrice": "60.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "30099",
+    "name": "Крабові палички 250 г De Luxe Foods&Goods Selected 40%  заморожені п/етилен, , Латвія",
+    "category": "Крабові палички",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/53797/catalog_list_53797.jpg",
+    "oldPrice": "76.90",
     "newPrice": "60.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -6950,6 +6950,16 @@
     "quantity": 0
   },
   {
+    "id": "11989",
+    "name": "Прокладки 16 шт Bella Perfecta Ultra Blue",
+    "category": "Гігієнічні прокладки/тампони",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/101121/catalog_list_101121.jpg",
+    "oldPrice": "99.90",
+    "newPrice": "82.50",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "25293",
     "name": "Нектар 1 л Біола Мультивітамін ПЕТ",
     "category": "Соки, нектари",
@@ -6960,12 +6970,12 @@
     "quantity": 0
   },
   {
-    "id": "11989",
-    "name": "Прокладки 16 шт Bella Perfecta Ultra Blue",
-    "category": "Гігієнічні прокладки/тампони",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/101121/catalog_list_101121.jpg",
-    "oldPrice": "99.90",
-    "newPrice": "82.50",
+    "id": "25973",
+    "name": "Чай (100 ф/п х 2 г) Rodzinna суміш ягідно-фруктова Форест Фрутс к/уп",
+    "category": "Чай",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/39995/catalog_list_39995.jpg",
+    "oldPrice": "104.90",
+    "newPrice": "82.90",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -6985,16 +6995,6 @@
     "category": "Олія та Оцет",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/65143/catalog_list_65143.jpg",
     "oldPrice": "92.37",
-    "newPrice": "82.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "25973",
-    "name": "Чай (100 ф/п х 2 г) Rodzinna суміш ягідно-фруктова Форест Фрутс к/уп",
-    "category": "Чай",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/39995/catalog_list_39995.jpg",
-    "oldPrice": "104.90",
     "newPrice": "82.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -7150,21 +7150,21 @@
     "quantity": 0
   },
   {
-    "id": "1912",
-    "name": "Корм 1 кг TEO для дорослих собак повнораціонний сухий з яловичиною",
-    "category": "Корм",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/64051/catalog_list_64051.png",
-    "oldPrice": "117.90",
-    "newPrice": "85.70",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "51629",
     "name": "Вареники 0,6 кг Рудь \"100%\" з картоплею та вершками п/ет",
     "category": "Вареники, Пельмені, Млинці",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/123097/catalog_list_123097.png",
     "oldPrice": "103.80",
+    "newPrice": "85.70",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "1912",
+    "name": "Корм 1 кг TEO для дорослих собак повнораціонний сухий з яловичиною",
+    "category": "Корм",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/64051/catalog_list_64051.png",
+    "oldPrice": "117.90",
     "newPrice": "85.70",
     "cardPrice": "--.--",
     "quantity": 0
@@ -7190,21 +7190,21 @@
     "quantity": 0
   },
   {
-    "id": "45529",
-    "name": "Рагу 445 г oвoчеве Верес с/б",
-    "category": "Овочева та фруктова консервація",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/126007/catalog_list_126007.jpg",
-    "oldPrice": "101.90",
-    "newPrice": "88.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "2043",
     "name": "Сосиски 300г М'ясна лавка/Своя лінія Тигреня",
     "category": "Сосиски, сардельки",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/87451/catalog_list_87451.jpg",
     "oldPrice": "104.90",
+    "newPrice": "88.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "45529",
+    "name": "Рагу 445 г oвoчеве Верес с/б",
+    "category": "Овочева та фруктова консервація",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/126007/catalog_list_126007.jpg",
+    "oldPrice": "101.90",
     "newPrice": "88.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -7216,16 +7216,6 @@
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/114193/catalog_list_114193.jpg",
     "oldPrice": "117.90",
     "newPrice": "89.20",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "41621",
-    "name": "Напій соковий 1,5 л Розумний вибір Яблуко-вишня ПЕТ",
-    "category": "Соки, нектари",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/117493/catalog_list_117493.jpg",
-    "oldPrice": "--.--",
-    "newPrice": "89.90",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -7284,6 +7274,16 @@
     "name": "Напій соковий 1,5 л Розумний вибір Виноград-гранат ПЕТ",
     "category": "Соки, нектари",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/117491/catalog_list_117491.jpg",
+    "oldPrice": "--.--",
+    "newPrice": "89.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "41621",
+    "name": "Напій соковий 1,5 л Розумний вибір Яблуко-вишня ПЕТ",
+    "category": "Соки, нектари",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/117493/catalog_list_117493.jpg",
     "oldPrice": "--.--",
     "newPrice": "89.90",
     "cardPrice": "--.--",
@@ -8860,6 +8860,16 @@
     "quantity": 0
   },
   {
+    "id": "49369",
+    "name": "Урологічни труси для жінок 8шт Tena Lady Pants Plus, м/уп",
+    "category": "Підгузки для дорослих",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/116701/catalog_list_116701.jpg",
+    "oldPrice": "249.70",
+    "newPrice": "180.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "67",
     "name": "Горілка 0,7л Хлібний Дар Класична 40%",
     "category": "Горілка",
@@ -9080,6 +9090,16 @@
     "quantity": 0
   },
   {
+    "id": "7166",
+    "name": "Вино 1л Vina Cruz Tempranillo червоне напівсолодке 12%, Іспанія",
+    "category": "Вино",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/32985/catalog_list_32985.jpg",
+    "oldPrice": "--.--",
+    "newPrice": "208.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "5",
     "name": "Горілка 0,7л Nemiroff Особлива 40%",
     "category": "Горілка",
@@ -9240,16 +9260,6 @@
     "quantity": 0
   },
   {
-    "id": "26639",
-    "name": "Бренді 0,5 л Смак Вірменії п'ять зірочок 40 % об ск/пл Республіка Вірменія",
-    "category": "Бренді",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/36225/catalog_list_36225.jpg",
-    "oldPrice": "289.50",
-    "newPrice": "227.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "47361",
     "name": "Бренді виноградний витриманий 0,5 л Aznauri V.V.S.О.Р. п'ять років 40% об ск/пл Україна",
     "category": "Бренді",
@@ -9260,12 +9270,12 @@
     "quantity": 0
   },
   {
-    "id": "43121",
-    "name": "Підгузники-трусики 24 шт Своя Лінія Mini Bee JUNIOR 5 м/уп",
-    "category": "Підгузки, пелюшки",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/96661/catalog_list_96661.jpg",
-    "oldPrice": "306.90",
-    "newPrice": "229.90",
+    "id": "26639",
+    "name": "Бренді 0,5 л Смак Вірменії п'ять зірочок 40 % об ск/пл Республіка Вірменія",
+    "category": "Бренді",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/36225/catalog_list_36225.jpg",
+    "oldPrice": "289.50",
+    "newPrice": "227.50",
     "cardPrice": "--.--",
     "quantity": 0
   },
