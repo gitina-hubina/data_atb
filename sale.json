@@ -200,16 +200,6 @@
     "quantity": 0
   },
   {
-    "id": "40153",
-    "name": "Корм 100 г Своя Лінія Pet's Up для дорослих котів з Кроликом м/уп",
-    "category": "Корм",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/88555/catalog_list_88555.png",
-    "oldPrice": "15.60",
-    "newPrice": "11.60",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "40157",
     "name": "Корм 100 г Своя Лінія Pet's Up для дорослих котів з Рибою м/уп",
     "category": "Корм",
@@ -234,6 +224,16 @@
     "name": "Корм 100 г Своя Лінія Pet's Up для дорослих котів з Яловичиною м/уп",
     "category": "Корм",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/88557/catalog_list_88557.png",
+    "oldPrice": "15.60",
+    "newPrice": "11.60",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "40153",
+    "name": "Корм 100 г Своя Лінія Pet's Up для дорослих котів з Кроликом м/уп",
+    "category": "Корм",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/88555/catalog_list_88555.png",
     "oldPrice": "15.60",
     "newPrice": "11.60",
     "cardPrice": "--.--",
@@ -310,21 +310,21 @@
     "quantity": 0
   },
   {
-    "id": "29693",
-    "name": "Гірчиця 100 г Розумний вибір Класична міцна п/б",
-    "category": "Соуси, кетчупи",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/71985/catalog_list_71985.png",
-    "oldPrice": "15.40",
-    "newPrice": "12.30",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "26097",
     "name": "Морозиво 65 г Розумний вибір з какао 8% ваф/стакан м/уп (Ласка)",
     "category": "Морозиво",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/35281/catalog_list_35281.jpg",
     "oldPrice": "15.50",
+    "newPrice": "12.30",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "29693",
+    "name": "Гірчиця 100 г Розумний вибір Класична міцна п/б",
+    "category": "Соуси, кетчупи",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/71985/catalog_list_71985.png",
+    "oldPrice": "15.40",
     "newPrice": "12.30",
     "cardPrice": "--.--",
     "quantity": 0
@@ -350,32 +350,22 @@
     "quantity": 0
   },
   {
-    "id": "51905",
-    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar light з молочною начинкою глазурований м/уп",
+    "id": "51903",
+    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar dark з какао та аром. шоколаду глазурований м/уп",
     "category": "Вафлі",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125629/catalog_list_125629.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125627/catalog_list_125627.jpg",
     "oldPrice": "--.--",
     "newPrice": "12.50",
     "cardPrice": "--.--",
     "quantity": 0
   },
   {
-    "id": "51905",
-    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar light з молочною начинкою глазурований м/уп",
+    "id": "51903",
+    "name": "Вафельний батончик 34г Своя лінія Waffle candy bar dark з какао та аром. шоколаду глазурований м/уп",
     "category": "Вафлі",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125629/catalog_list_125629.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125627/catalog_list_125627.jpg",
     "oldPrice": "--.--",
     "newPrice": "12.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "5117",
-    "name": "Елемент живлення лужний Своя лінія LR03 AAA 1 шт",
-    "category": "Батарейки",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/108935/catalog_list_108935.jpg",
-    "oldPrice": "16.90",
-    "newPrice": "12.70",
     "cardPrice": "--.--",
     "quantity": 0
   },
@@ -390,21 +380,11 @@
     "quantity": 0
   },
   {
-    "id": "7360",
-    "name": "Приправа 25г Своя Лінія до м'яса суміш пряноароматична",
-    "category": "Приправи та маринади",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6501/catalog_list_6501.jpg",
-    "oldPrice": "15.70",
-    "newPrice": "12.70",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "7322",
-    "name": "Приправа 25г Своя Лінія до шашлику суміш пряноароматична",
-    "category": "Приправи та маринади",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6495/catalog_list_6495.jpg",
-    "oldPrice": "15.70",
+    "id": "5117",
+    "name": "Елемент живлення лужний Своя лінія LR03 AAA 1 шт",
+    "category": "Батарейки",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/108935/catalog_list_108935.jpg",
+    "oldPrice": "16.90",
     "newPrice": "12.70",
     "cardPrice": "--.--",
     "quantity": 0
@@ -424,6 +404,26 @@
     "name": "Приправа 25г Своя Лінія до плову суміш пряноароматична",
     "category": "Приправи та маринади",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6494/catalog_list_6494.jpg",
+    "oldPrice": "15.70",
+    "newPrice": "12.70",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "7322",
+    "name": "Приправа 25г Своя Лінія до шашлику суміш пряноароматична",
+    "category": "Приправи та маринади",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6495/catalog_list_6495.jpg",
+    "oldPrice": "15.70",
+    "newPrice": "12.70",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "7360",
+    "name": "Приправа 25г Своя Лінія до м'яса суміш пряноароматична",
+    "category": "Приправи та маринади",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/6501/catalog_list_6501.jpg",
     "oldPrice": "15.70",
     "newPrice": "12.70",
     "cardPrice": "--.--",
@@ -630,20 +630,20 @@
     "quantity": 0
   },
   {
-    "id": "36905",
-    "name": "Чай (20 ф/п х 1 г) Розумний вибір Tea Way Ромашка трав'яний к/уп",
+    "id": "36907",
+    "name": "Чай (20 ф/п х 1,35 г) Розумний вибір Tea Way М'ята трав'яний к/уп",
     "category": "Чай",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/111073/catalog_list_111073.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/111079/catalog_list_111079.jpg",
     "oldPrice": "17.90",
     "newPrice": "15.30",
     "cardPrice": "--.--",
     "quantity": 0
   },
   {
-    "id": "36907",
-    "name": "Чай (20 ф/п х 1,35 г) Розумний вибір Tea Way М'ята трав'яний к/уп",
+    "id": "36905",
+    "name": "Чай (20 ф/п х 1 г) Розумний вибір Tea Way Ромашка трав'яний к/уп",
     "category": "Чай",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/111079/catalog_list_111079.jpg",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/111073/catalog_list_111073.jpg",
     "oldPrice": "17.90",
     "newPrice": "15.30",
     "cardPrice": "--.--",
@@ -670,21 +670,21 @@
     "quantity": 0
   },
   {
-    "id": "46975",
-    "name": "Напій кавовий (18/18,7/21,3 г ) Jacobs Trio Pack смак в асортименті, м/уп",
-    "category": "Кава, какао",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125953/catalog_list_125953.png",
-    "oldPrice": "19.40",
-    "newPrice": "15.60",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "31587",
     "name": "Вафлі 30 г My Motto з какао-кремовою, горіхово-кремовою начинкою м/уп Болгарія",
     "category": "Вафлі",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/60693/catalog_list_60693.png",
     "oldPrice": "20.30",
+    "newPrice": "15.60",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
+    "id": "46975",
+    "name": "Напій кавовий (18/18,7/21,3 г ) Jacobs Trio Pack смак в асортименті, м/уп",
+    "category": "Кава, какао",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/125953/catalog_list_125953.png",
+    "oldPrice": "19.40",
     "newPrice": "15.60",
     "cardPrice": "--.--",
     "quantity": 0
@@ -4850,16 +4850,6 @@
     "quantity": 0
   },
   {
-    "id": "28171",
-    "name": "Горілка 0,2 л Biala ТМ Zubrowka 40% об ск/бут Польща",
-    "category": "Горілка",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/48539/catalog_list_48539.jpg",
-    "oldPrice": "66.50",
-    "newPrice": "51.50",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
     "id": "1812",
     "name": "Пиво 1,25л Своя Лінія Пивоварня №1 Міцне світле фільтроване",
     "category": "Пиво",
@@ -6790,6 +6780,16 @@
     "quantity": 0
   },
   {
+    "id": "41619",
+    "name": "Напій соковий 1,5 л Розумний вибір Виноград-гранат ПЕТ",
+    "category": "Соки, нектари",
+    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/117491/catalog_list_117491.jpg",
+    "oldPrice": "--.--",
+    "newPrice": "79.90",
+    "cardPrice": "--.--",
+    "quantity": 0
+  },
+  {
     "id": "41621",
     "name": "Напій соковий 1,5 л Розумний вибір Яблуко-вишня ПЕТ",
     "category": "Соки, нектари",
@@ -6855,16 +6855,6 @@
     "category": "Колготи, гольфи, шкарпетки",
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/120467/catalog_list_120467.jpg",
     "oldPrice": "106.60",
-    "newPrice": "79.90",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "41619",
-    "name": "Напій соковий 1,5 л Розумний вибір Виноград-гранат ПЕТ",
-    "category": "Соки, нектари",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/117491/catalog_list_117491.jpg",
-    "oldPrice": "--.--",
     "newPrice": "79.90",
     "cardPrice": "--.--",
     "quantity": 0
@@ -10076,16 +10066,6 @@
     "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/116629/catalog_list_116629.jpg",
     "oldPrice": "719.99",
     "newPrice": "575.99",
-    "cardPrice": "--.--",
-    "quantity": 0
-  },
-  {
-    "id": "4699",
-    "name": "Віскі 0,7л SPEYMHOR шотландський односолодовий 40% у тубусі, Шотландія",
-    "category": "Інший алкоголь",
-    "imageUrl": "https://src.zakaz.atbmarket.com/cache/photos/28317/catalog_list_28317.jpg",
-    "oldPrice": "741.00",
-    "newPrice": "590.50",
     "cardPrice": "--.--",
     "quantity": 0
   },
